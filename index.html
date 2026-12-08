@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Аквагрим | Праздник начинается здесь</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff9ed;
+  color: #263b32;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  color: #27845e;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #263b32;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 65px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 260px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #f17c42;
+}
+
+.hero p {
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 27px;
+  background: #f17c42;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 260px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 35px;
+  object-fit: cover;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.about {
+  background: #e5f1d9;
+  border-radius: 35px;
+  margin: 20px 5%;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+footer {
+  text-align: center;
+  padding: 50px 20px;
+  background: #263b32;
+  color: white;
+}
+
+footer a {
+  color: #ffe18b;
+  text-decoration: none;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 7px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Аквагрим</div>
+  <nav>
+    <a href="#works">Работы</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Немного<br><span>волшебства</span><br>на лице!</h1>
+      <p>Яркий аквагрим, улыбки и атмосфера настоящего праздника для детей и взрослых.</p>
+      <a class="btn" href="#contacts">Заказать аквагрим</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=900" alt="Праздник">
+    </div>
+  </div>
+
+  <section id="works">
+    <h2>Мои работы</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500" alt="Детский праздник">
+      <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=500" alt="Детский праздник">
+      <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=500" alt="Детский праздник">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Праздник начинается с улыбки!</h2>
+    <p>Создаю яркие образы с помощью безопасного профессионального аквагрима. Работаю на детских праздниках, днях рождения, фестивалях и мероприятиях.</p>
+  </section>
+</main>
+
+<footer id="contacts">
+  <h2>Давайте устроим праздник!</h2>
+  <p>Свяжитесь со мной для заказа</p>
+  <br>
+  <p>Телефон: <a href="tel:+70000000000">Добавить номер</a></p>
+  <p>Telegram: <a href="https://t.me/">Написать мне</a></p>
+</footer>
+
+</body>
+</html>
