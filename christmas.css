@@ -1,0 +1,84 @@
+
+/* CHRISTMAS THEME */
+
+body {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Снег */
+.snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -20px;
+  color: white;
+  font-size: 12px;
+  text-shadow: 0 0 5px #8bb9d9;
+  animation: snowfall linear infinite;
+  opacity: 0.85;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+/* Еловые ветки */
+.fir-frame {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+}
+
+.fir-top {
+  position: absolute;
+  top: -15px;
+  left: 0;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.fir-left,
+.fir-right {
+  position: absolute;
+  top: 100px;
+  height: 75%;
+  width: 100px;
+  object-fit: cover;
+}
+
+.fir-left {
+  left: -35px;
+}
+
+.fir-right {
+  right: -35px;
+  transform: scaleX(-1);
+}
+
+/* Эльф */
+.elf {
+  position: fixed;
+  bottom: 15px;
+  left: 15px;
+  width: 90px;
+  z-index: 1100;
+  pointer-events: none;
+  animation: elf-bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes elf-bounce {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
